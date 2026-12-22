@@ -1,0 +1,13 @@
+﻿Question,Metric,Result,Calculation / Query Logic
+Q1,Delivered orders,"316,981",Count cleaned orders where status = DELIVERED
+Q2,City-wise net GMV ranking,"1. Bengaluru ₹3,21,23,771.74; 2. Mumbai ₹2,91,64,027.49; 3. Gurugram ₹1,70,17,372.66; 4. Hyderabad ₹1,68,15,852.52",City-wise delivered GMV minus linked refunds; rank descending
+Q3,Night order share,16.89%,Night delivered orders / all delivered orders since launch × 100
+Q4,Night vs Day AOV,₹475.08 vs ₹575.30,"Average GMV per delivered order, grouped by night/day"
+Q5,Night vs Day on-time,80.31% vs 66.58%,Orders delivered within promised minutes / delivered orders × 100
+Q6,Night vs Day contribution/order,-₹21.52 vs ₹97.17,"Net revenue minus rider cost, packaging and applicable night store cost, divided by orders"
+Q7,Worst city contribution/order,Hyderabad (-₹52.14),City-wise night contribution divided by night orders
+Q8,Night repeat rate,85.72%,Customers with 2+ night orders / customers with at least 1 night order × 100
+Q9,Night vs Day refund rate,2.72% vs 1.81%,"Refunded GMV / original delivered GMV × 100, classified by original order time"
+Q10,Duplicate rows removed,"3,702",Count duplicate order_id rows in raw orders
+Q11,Raw UTC timestamp rows,"102,224",Count raw created_at values ending in Z
+Q12,Free-delivery experiment lift,14.85%,(Free-delivery mean night orders/user / control mean - 1) × 100

@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+orders.csv
+orders_clean.csv
+launch_orders_working.csv
+customers.csv
+experiment_assignment.csv
+riders.csv
+stores.csv
+cost_rider_by_hour.csv
+cost_sheet.json

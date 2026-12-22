@@ -1,0 +1,13 @@
+Question,Metric,Result
+Q1,Cleaned delivered orders,"316,981"
+Q2,Top city by net GMV,"Bengaluru - ₹32,123,771.74"
+Q3,Night order share,16.89%
+Q4,Night vs Day AOV,₹475.08 vs ₹575.30
+Q5,Night vs Day on-time rate,80.31% vs 66.58%
+Q6,Night vs Day contribution per order,-₹21.52 vs ₹97.17
+Q7,Worst city by night contribution per order,Hyderabad (₹52.14 loss per order)
+Q8,Night repeat rate,85.72%
+Q9,Night vs Day refund rate,2.72% vs 1.81%
+Q10,Duplicate rows removed,"3,702"
+Q11,Raw UTC timestamp rows,"102,224"
+Q12,Free delivery experiment lift,14.85%
